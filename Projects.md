@@ -1,0 +1,1 @@
+Fun projects that preform various tasks like adding numbers, flipping coins, or mixing coins, etc.
