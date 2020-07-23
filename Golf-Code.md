@@ -21,5 +21,7 @@ def getParScores():
        total_par = sum(parScores)
 ```
 
-This code gives each hole a random par from 3 - 5 and gives it a variable. This helps lay the way for the golfer scores
+This code gives each hole a random par from 3 - 5 and gives it a variable. This helps lay the way for the golfer scores to be randomized with the par of the hole.
+
+###
 
